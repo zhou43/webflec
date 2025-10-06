@@ -1,0 +1,147 @@
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0px 0px 100px #d51717;
+    border-radius: 0px 100px 0px 00px
+
+
+}
+img:hover {
+    transform: scale(1.1);
+}
+h1{
+    font-size: 36px;
+    animation:fadeIn 2s ease-in-out;
+
+}
+h1.rouge{
+    font-size: 32px;
+}
+.rouge{
+
+
+  font-family: "Rouge Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.d1{
+    background-color: #a140a0;
+
+}
+.d2{
+    background-color: #eab2e9;
+}
+.d1 p{
+    margin : 0px;
+}
+main {
+
+
+}
+
+header{
+    background-color: #ddb7ec;
+    color: #070404;
+    padding:20px;
+
+
+}
+nav{
+    display: flex;
+    justify-content: flex-start;
+    gap : 20px;
+
+
+
+}
+nav a{
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    transition: color 1s;
+
+}
+nav a:hover{
+    color: #e60606;
+
+}
+section{
+    flex: 2;
+
+
+}
+aside{
+    flex: 2;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 400px;
+}
+input, textarea{
+    padding: 10px;
+    border: 1px solid #cc6868;
+    border-radius: 5px;
+    font-size: 1rem;
+
+}
+input:focus, textarea:focus{
+    border: 3px solid #a140a0;
+    outline: none;
+}
+button{
+    background-color: #cc6868;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 1s background-color;
+}
+button:hover{
+    background-color: #a140a0;
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding : 20px;
+    justify-content: center;
+}
+
+.card{
+    background-color: #3ba1b3;
+    border: 1px solid;
+    border-radius: 5px;
+    width: 300px;
+    padding : 20px;
+
+}
+.card img{
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+
+}
+body.dark{
+    background-color: #070404;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+
+    }
+}
+@media (max-width: 800px) {
+main{
+    flex-direction: column;
+
+}
+}
